@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>CBT Pro — Sistem Ujian Berbasis Komputer</title>
+  <title>CBT SMPN 71 BANDUNG — Sistem Ujian Berbasis Komputer</title>
   <!-- Google Fonts & FontAwesome Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -736,7 +736,7 @@
       line-height: 2.0 !important;
     }
 
-    /* Proteksi Anti-Curang CBT Pro v5.0 (Khusus Mode Ujian Siswa) */
+    /* Proteksi Anti-Curang SMPN 71 BANDUNG v5.0 (Khusus Mode Ujian Siswa) */
     body.exam-focus-mode {
       -webkit-user-select: none;
       user-select: none;
@@ -865,7 +865,7 @@
   <div id="loginView" class="login-wrapper">
     <div class="login-card">
       <img id="loginSchoolLogo" src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo Sekolah" class="login-logo">
-      <div id="loginSchoolName" class="login-title">CBT PRO NUSANTARA</div>
+      <div id="loginSchoolName" class="login-title">CBT SMPN 71 BANDUNG</div>
       <div id="loginSubtitle" class="login-subtitle">Sistem Ujian Berbasis Komputer Terintegrasi</div>
 
       <form id="loginForm" onsubmit="handleLoginSubmit(event)">
@@ -902,7 +902,7 @@
       <div class="sidebar-brand">
         <img id="sidebarLogo" src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo">
         <div class="sidebar-brand-text">
-          <h2 id="sidebarSchoolName">CBT PRO</h2>
+          <h2 id="sidebarSchoolName">CBT SMPN 71 BANDUNG</h2>
           <span id="sidebarAcademicYear">TP 2026/2027 - Ganjil</span>
         </div>
       </div>
@@ -2069,7 +2069,7 @@
       <div style="display:flex; align-items:center; gap:12px;">
         <img id="studentTopLogo" src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo" style="width:38px; height:38px; border-radius:8px; background:#fff; padding:3px;">
         <div>
-          <div id="studentTopSchool" style="font-weight:800; font-size:15px;">CBT PRO SEKOLAH</div>
+          <div id="studentTopSchool" style="font-weight:800; font-size:15px;">CBT SMPN 71 BANDUNG</div>
           <div id="studentTopSub" style="font-size:11.5px; color:#93c5fd;">Portal Peserta Ujian</div>
         </div>
       </div>
@@ -2362,8 +2362,8 @@
 
     /* ================= KONFIGURASI SUPABASE (WAJIB DIISI SEBELUM UPLOAD KE GITHUB) ================= */
     const SUPABASE_CONFIG = {
-      url: 'https://PROYEK_ANDA.supabase.co',      // Ganti dengan Project URL Supabase Anda
-      anonKey: 'GANTI_ANON_PUBLIC_KEY_ANDA',       // Ganti dengan anon public key Supabase Anda
+      url: 'https://qljavzupbhuomuaaztrw.supabase.co',      // Ganti dengan Project URL Supabase Anda
+      anonKey: 'sb_publishable_EWeMLKvt-BHXBRo_N0-vZw_QCb7XkGN',       // Ganti dengan anon public key Supabase Anda
       bucket: 'cbt-assets'
     };
 
@@ -2428,7 +2428,7 @@
     /* --- GENERATOR TEMPLATE WORD (.DOCX) CLIENT-SIDE (JSZIP) --- */
     async function generateOfficialWordTemplateClient() {
       const lines = [
-        'TEMPLATE RESMI IMPOR SOAL CBT PRO (MENDUKUNG GAMBAR & MATH EQUATION)',
+        'TEMPLATE RESMI IMPOR SOAL CBT SMPN 71 BANDUNG (MENDUKUNG GAMBAR & MATH EQUATION)',
         'Petunjuk Penggunaan:',
         '1. Pisahkan setiap nomor soal dengan penanda [SOAL].',
         '2. Sisipkan gambar langsung di bawah baris soal atau opsi jawaban.',
@@ -6459,7 +6459,7 @@
       const stripHtml = s => String(s || '').replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').trim();
       const mkP = (txt, bold) => '<w:p><w:r>' + (bold ? '<w:rPr><w:b/></w:rPr>' : '') + '<w:t xml:space="preserve">' + escXml(txt) + '</w:t></w:r></w:p>';
       const s = STATE.settings || {};
-      let body = mkP('EKSPOR BANK SOAL — ' + (s.SCHOOL_NAME || 'CBT PRO'), true);
+      let body = mkP('EKSPOR BANK SOAL — ' + (s.SCHOOL_NAME || 'CBT SMPN 71 BANDUNG'), true);
       body += mkP('Total Soal Diekspor: ' + list.length + ' Butir', false);
       body += mkP('================================================================================', false);
       list.forEach((q, idx) => {
@@ -6634,7 +6634,7 @@
         const text = await file.text();
         const parsed = JSON.parse(text);
         if (!parsed || !parsed.tables || typeof parsed.tables !== 'object') {
-          showToast('File bukan format Backup Universal CBT Pro v5.2 yang valid.', 'error');
+          showToast('File bukan format Backup Universal CBT SMPN 71 BANDUNG v5.2 yang valid.', 'error');
           return;
         }
 
@@ -7386,7 +7386,7 @@
       const escXml = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
       const s = STATE.settings || {};
       const mkP = (txt, bold) => '<w:p><w:r>' + (bold ? '<w:rPr><w:b/></w:rPr>' : '') + '<w:t xml:space="preserve">' + escXml(txt) + '</w:t></w:r></w:p>';
-      let body = mkP('REKAP JAWABAN ESSAY SISWA — ' + (s.SCHOOL_NAME || 'CBT PRO'), true);
+      let body = mkP('REKAP JAWABAN ESSAY SISWA — ' + (s.SCHOOL_NAME || 'SMPN 71 BANDUNG'), true);
       body += mkP('Ujian: ' + data.exam.ExamTitle + ' | Mata Pelajaran: ' + (data.exam.SubjectName || '-'), false);
       body += mkP('--------------------------------------------------------------------------------', false);
       data.rows.forEach((r, i) => {
